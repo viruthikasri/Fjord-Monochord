@@ -1,0 +1,1 @@
+(function(F){F.Collision={blocked:function(x,y){const s=F.state,level=F.LEVELS[s.level];for(const wall of level.walls){if(x>wall.x-17&&x<wall.x+wall.w+17&&y>wall.y-17&&y<wall.y+wall.h+17){if(F.Bridges.open()&&Math.abs(x-s.bridgeX)<92&&y>210&&y<350)continue;return true;}}return false;}}})(window.Fjord);
