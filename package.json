@@ -1,0 +1,1 @@
+{"name":"fjord-monochord","version":"1.0.0","private":true,"description":"Two-level glacier-floe ratio puzzle game","scripts":{"test":"node tests/logic.test.js","serve":"npx serve ."},"license":"MIT"}
