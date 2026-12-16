@@ -1,0 +1,1 @@
+(function(F){F.createState=function(level){return{level,player:{...F.LEVELS[level].player},battery:[100,100],solved:F.LEVELS[level].strings.map(()=>false),splits:F.LEVELS[level].strings.map(()=>null),bridgeX:F.LEVELS[level].bridge.x,bridgeShift:0,won:false,lastTime:0,keys:{},dashTime:0,particles:[],message:"Awaiting your alignment…"};};F.state=F.createState(0)})(window.Fjord);
