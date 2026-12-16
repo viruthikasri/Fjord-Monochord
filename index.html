@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071a2a"><meta name="description" content="Fjord Monochord — a two-level glacier-floe ratio puzzle.">
+<title>Fjord Monochord</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+<header class="topbar"><a class="brand" href="./"><span class="brand-mark">❄</span><span>FJORD <b>MONOCHORD</b></span></a><div class="top-meta"><span class="live-dot"></span> POLAR RESEARCH STATION <span class="version">G0523</span></div></header>
+<main>
+<section class="intro"><div><p class="eyebrow">GLACIER-FLOE PUZZLE / FIELD 02</p><h1>Find the <em>perfect</em> resonance.</h1><p class="lead">Align the floe bridges. Divide each vibrating string into its exact ratio. Keep both batteries alive.</p></div><div class="level-tabs" id="levelTabs"><button class="level-tab active" data-level="0">01 <small>TRAINING</small></button><button class="level-tab" data-level="1">02 <small>DUAL CHANNEL</small></button></div></section>
+<section class="game-layout">
+<div class="play-panel"><div class="panel-head"><div><span class="eyebrow">LIVE NAVIGATION</span><h2 id="levelName">The Quiet Channel</h2></div><span class="status-pill" id="statusPill">● IN PROGRESS</span></div>
+<div class="canvas-wrap"><canvas id="gameCanvas" width="960" height="560" aria-label="Fjord puzzle game area"></canvas><div class="canvas-hint" id="canvasHint">MOVE: WASD / ARROWS <i>•</i> DASH: SPACE</div></div>
+<div class="play-footer"><div class="objective"><span class="mini-icon">◎</span><div><small>MISSION</small><strong id="objectiveText">Tune the string, then reach the beacon.</strong></div></div><button class="secondary-btn" id="restartBtn">↻ Restart</button></div></div>
+<aside class="side-panel">
+<div class="side-card"><div class="card-title"><span>01 / STRING RATIO</span><span class="tiny-tag">PRECISION</span></div><p class="instruction" id="stringInstruction">Click the string at the correct point to divide it into a 1 : 2 ratio.</p><div id="stringPuzzles"></div><p class="feedback" id="feedback" aria-live="polite">Awaiting your alignment…</p></div>
+<div class="side-card battery-card"><div class="card-title"><span>02 / DUAL BATTERY</span><span class="tiny-tag">ENERGY</span></div><div class="battery-row"><span>PORT</span><div class="battery-track"><i id="batteryA"></i></div><b id="batteryAText">100%</b></div><div class="battery-row"><span>STARBOARD</span><div class="battery-track"><i id="batteryB"></i></div><b id="batteryBText">100%</b></div><p class="battery-note">High-speed dashes consume energy. Walk to conserve power.</p></div>
+<div class="side-card controls-card"><div class="card-title"><span>FIELD CONTROLS</span><span class="tiny-tag">HELP</span></div><div class="control-line"><kbd>W A S D</kbd><span>Move across the floes</span></div><div class="control-line"><kbd>SPACE</kbd><span>High-speed dash</span></div><div class="control-line"><kbd>CLICK</kbd><span>Split a vibrating string</span></div><div class="control-line"><kbd>R</kbd><span>Restart current level</span></div></div>
+<div class="side-card progress-card"><div class="card-title"><span>EXPEDITION LOG</span><span class="tiny-tag" id="progressCount">0 / 2</span></div><div class="progress-track"><i id="progressBar"></i></div><p id="progressText">Two channels remain to be tuned.</p></div>
+</aside></section>
+<section class="bottom-note"><span>✳</span> A steady hand beats a fast dash. Tune every string before crossing the fjord.</section>
+</main>
+<footer>FJORD MONOCHORD <span>•</span> BUILT FOR THE NORTHERN LIGHTS</footer>
+</div>
+<div class="modal hidden" id="winModal"><div class="modal-card"><div class="win-symbol">✦</div><p class="eyebrow">EXPEDITION COMPLETE</p><h2 id="winTitle">Channel restored!</h2><p id="winMessage">Every string is in tune.</p><button class="primary-btn" id="nextLevelBtn">Continue expedition →</button></div></div>
+<script src="js/config.js"></script><script src="js/levels.js"></script><script src="js/state.js"></script><script src="js/battery.js"></script><script src="js/strings.js"></script><script src="js/player.js"></script><script src="js/bridges.js"></script><script src="js/collision.js"></script><script src="js/input.js"></script><script src="js/renderer.js"></script><script src="js/ui.js"></script><script src="js/audio.js"></script><script src="js/game.js"></script><script src="js/main.js"></script>
+</body></html>
