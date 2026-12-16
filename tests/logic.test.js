@@ -1,0 +1,1 @@
+const assert=require("node:assert/strict");const ratio=(a,b)=>a/(a+b);assert.equal(ratio(1,2),1/3);assert.equal(ratio(2,3),.4);assert.ok(Math.abs(ratio(3,4)-3/7)<1e-12);console.log("Fjord Monochord logic checks passed.");
