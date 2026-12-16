@@ -1,0 +1,1 @@
+(function(F){F.Bridges={open:function(){return F.Strings.allSolved();},update:function(){const s=F.state;if(this.open())s.bridgeShift=Math.min(1,s.bridgeShift+.035);},isCrossable:function(x,y){return this.open()&&Math.abs(x-sBridgeX())<90&&y>210&&y<350;}};function sBridgeX(){return F.state.bridgeX}})(window.Fjord);
